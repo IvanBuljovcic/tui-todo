@@ -4,7 +4,9 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "dev": "bun run --inspect=6499 --watch src/index.tsx"
+    "dev": "bun --watch src/index.tsx",
+    "dev:debug": "bun --inspect-brk --watch src/index.tsx",
+    "watch-log": "powershell -ExecutionPolicy Bypass -File watch-debug.ps1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.3.2",
